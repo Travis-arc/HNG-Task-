@@ -39,6 +39,6 @@ When the API endpoint is accessed, it fetches a cat fact and combines it with my
        "stack": "Django/Python"
      }
      "timestamp": "2025-10-18T14:30:00Z"
-     "cat_fact": "Cats have five toes on their front paws but only four on the back ones."
+     "fact": "Cats have five toes on their front paws but only four on the back ones."
    }
 
